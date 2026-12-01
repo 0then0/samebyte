@@ -41,12 +41,12 @@
   },
   "homepage": "https://github.com/0then0/samebyte#readme",
   "dependencies": {
-    "@actions/expressions": "^0.3.61",
+    "@actions/expressions": "^0.3.62",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.3",
-    "@types/node": "^26.6.5",
+    "@biomejs/biome": "^2.6.8",
+    "@types/node": "^26.6.6",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2"
   },
